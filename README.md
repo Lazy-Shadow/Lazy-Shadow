@@ -27,21 +27,21 @@
 
 <h2 align="center">🚀 What I Do</h2>
 
-<p align="center">
+<h3 align="center">
   <b>Full-Stack Web</b> · React, Next.js, Node.js, TypeScript<br>
   <b>Mobile</b> · Flutter, Dart, Android<br>
   <b>Backend &amp; APIs</b> · FastAPI, Laravel, .NET, Firebase, Oracle<br>
   <b>Design &amp; 3D</b> · Blender, After Effects, Figma
-</p>
+</h3>
 
 <h2 align="center">✨ What I'm Into</h2>
 
-<p align="center">
+<h3 align="center">
   Clean, fast interfaces and design systems that feel invisible<br>
   3D on the web, motion design, and micro-interactions<br>
   Automation, dev tooling, and self-hosted everything<br>
   Anime, games, and side projects that actually ship
-</p>
+</h3>
 
 <h2 align="center">📊 GitHub Stats</h2>
 
@@ -64,7 +64,7 @@
 
 <h2 align="center">🧰 Tech Stack</h2>
 
-<p align="center"><sub><b>Languages</b></sub></p>
+<p align="center"><b>Languages</b></p>
 
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="JavaScript" />&nbsp;
@@ -77,7 +77,7 @@
   <img src="https://cdn.simpleicons.org/rust/BB9AF7" height="30" alt="Rust" />
 </p>
 
-<p align="center"><sub><b>Frontend</b></sub></p>
+<p align="center"><b>Frontend</b></p>
 
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="React" />&nbsp;
@@ -89,7 +89,7 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="CSS3" />
 </p>
 
-<p align="center"><sub><b>Backend & Data</b></sub></p>
+<p align="center"><b>Backend & Data</b></p>
 
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="30" alt="Node.js" />&nbsp;
@@ -102,7 +102,7 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/discordjs/discordjs-original.svg" height="30" alt="Discord.js" />
 </p>
 
-<p align="center"><sub><b>Mobile</b></sub></p>
+<p align="center"><b>Mobile</b></p>
 
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="30" alt="Flutter" />&nbsp;
@@ -110,7 +110,7 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" height="30" alt="Android Studio" />
 </p>
 
-<p align="center"><sub><b>Tools</b></sub></p>
+<p align="center"><b>Tools</b></p>
 
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="Git" />&nbsp;
@@ -123,7 +123,7 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/eslint/eslint-original.svg" height="30" alt="ESLint" />
 </p>
 
-<p align="center"><sub><b>Design</b></sub></p>
+<p align="center"><b>Design</b></p>
 
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/blender/blender-original.svg" height="30" alt="Blender" />&nbsp;
