@@ -18,7 +18,7 @@
 
 <img align="right" height="130" src="https://preview.redd.it/klee-meme-template-smirks-v0-af560wcdfk161.png?auto=webp&s=a669cc13c889231f368669a943153806982dc22f" alt="Klee smirks" />
 
-- 🔭 Currently building **web solutions at Blank CO PH Solutions**
+- 🔭 Currently building **web solutions at BlankCO PH Solutions**
 - 🌱 Exploring **3D on the web**, **cloud deployments**, and **design systems**
 - 💬 Ask me about **React, Node.js, Flutter, or building for the web**
 - ⚡ Fun fact: **I'll spend two hours automating a five-minute task.**
